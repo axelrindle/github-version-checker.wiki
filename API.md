@@ -4,7 +4,7 @@ const versionCheck = require('github-version-checker');
 ```
 
 ### `function versionCheck(options, [callback])`
-Performs an update check with the given options. The `callback` is optional, can be left out to return a `Promise`.
+Performs an update check with the given options. The `callback` is optional, can be omitted to return a `Promise`.
 
 #### The `options` object
 Option | Description | Default Value
