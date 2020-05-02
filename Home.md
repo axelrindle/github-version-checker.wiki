@@ -10,7 +10,6 @@ const options = {
   repo: 'github-version-checker',                    // repository name
   owner: 'axelrindle',                               // repository owner
   currentVersion: pkg.version,                       // your app's current version
-  fetchTags: false                                   // whether to fetch releases or tags
 };
 versionCheck(options, function (error, update) { // callback function
   if (error) throw error;
