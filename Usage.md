@@ -1,4 +1,3 @@
-## Usage
 ```javascript
 // require modules
 const versionCheck = require('github-version-checker');
